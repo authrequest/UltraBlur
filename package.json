@@ -1,0 +1,23 @@
+{
+  "name": "ultrablur-js",
+  "version": "1.0.0",
+  "description": "Standalone implementation of Plexamp's UltraBlur gradient effect",
+  "type": "module",
+  "main": "ultrablur.js",
+  "exports": {
+    ".": "./ultrablur.js"
+  },
+  "scripts": {
+    "example": "node example.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "plex",
+    "plexamp",
+    "ultrablur",
+    "gradient",
+    "svg"
+  ],
+  "author": "",
+  "license": "MIT"
+}
